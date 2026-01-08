@@ -1,0 +1,10 @@
+﻿## Interface:11200
+## Title:DistanceWarning v 1.7.4 简体中文版
+## Notes:DistanceWarning
+## Title-zhCN:DistanceWarning 距离显示
+## Notes-zhCN:全职业通用距离显示插件
+## Author:卡特铁角
+## SavedVariables:DISTANCEWARNING_SAVE
+## OptionalDeps:
+## Dependencies:
+DistanceWarning.xml
